@@ -12,8 +12,7 @@
 <div class="accueil-labyrinthe">
     <div class="labyrinthe-texte">
         <span class="petit-titre">Labyrinthe (Web) </span>
-        <h3 class="alinea">Tu es bloqué dans un labyrinthe web, à toi de trouver la sortie !
-        </h3>
+        <h3 class="alinea">Tu es bloqué dans un labyrinthe web, à toi de trouver la sortie !</h3>
         <img src="image/cadre.png" alt="Image de présentation" class="image-contenu">
         <img src="image/plan.png" alt="Image de présentation" class="image-contenu">
         <div class="strava-ligne">
