@@ -30,18 +30,18 @@
     
     <div class="cv-container">
 
-        <a href="cvethan.png"
+        <a href="CV_ethan_bertrand.png"
         target="_blank"
         rel="noopener"
         title="Voir le CV en taille réelle">
 
             <img
-                src="cvethan.png"
+                src="CV_ethan_bertrand.png"
                 alt="CV d'Ethan Bertrand"
                 class="cv-image">
         </a>
 
-        <a href="cvethan.pdf"
+        <a href="CV_ethan_bertrand.pdf"
         download
         class="bouton-centre">
             Télécharger mon CV
