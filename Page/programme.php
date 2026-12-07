@@ -92,17 +92,6 @@ $debouches = [
         </div>
     </header>
 
-    <!-- MENU DE NAVIGATION -->
-    <nav class="navbar">
-        <ul>
-            <li><a href="#presentation">Présentation</a></li>
-            <li><a href="#competences">Compétences</a></li>
-            <li><a href="#projets">Projets</a></li>
-            <li><a href="#stages">Stages</a></li>
-            <li><a href="#debouches">Débouchés</a></li>
-        </ul>
-    </nav>
-
     <main>
 
         <!-- PRÉSENTATION -->

@@ -37,8 +37,8 @@ $page = $_GET['page'] ?? 'accueil';
         <div class="header-inner">
             <img src="limage.png" alt="Photo de profil" class="photo-profil">
             <div class="entete-cv">
-                <h1>Bertrand<br>Ethan</h1>
-                <h2>Étudiant</h2>
+                <h1>BERTRAND<br>Ethan</h1>
+                <h2>Étudiant en informatique</h2>
             </div>
         </div>
     </header>
